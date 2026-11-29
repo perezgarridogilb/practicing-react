@@ -3,13 +3,14 @@ import { useState } from 'react'
 // import reactLogo from './assets/react.svg'
 // import viteLogo from './assets/vite.svg'
 import { Button, Col } from 'react-bootstrap'
+import NavbarMenu from '../components/NavbarMenu.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-<Button variant="primary">Button #1</Button>
+<NavbarMenu/>
     </>
   )
 }
