@@ -1,23 +1,25 @@
 import React from 'react';
-import { Card, Col } from 'react-bootstrap';
-
+import { Card, Col } from "react-bootstrap";
 import './CardService.css';
 
-export default function CardService({ servicesArray }) {
+export default function CardService({ service }) {
+  const { title, subtitle, image, footer, link } = service;
+
   return (
-    <>
-      {servicesArray.map((service) => (
-        <Col key={service.title}>
-          <Card className="CardService h-100">
-            <Card.Img variant="top" src={service.image} alt={service.title} />
-            <Card.Body>
-              <Card.Title>{service.title}</Card.Title>
-              <Card.Text>{service.subtitle}</Card.Text>
-              <Card.Link href={service.link}>{service.footer}</Card.Link>
-            </Card.Body>
-          </Card>
-        </Col>
-      ))}
-    </>
+    <Col className="container-card-service">
+      <Card>
+        <Card.Img src={image} alt={title} />
+        <Card.Body>
+          <Card.Title>{title}</Card.Title>
+          <Card.Text>{subtitle}</Card.Text>
+        </Card.Body>
+        <Card.Footer>
+          <a href={link} target="_blank" rel="noreferrer">
+            {footer}
+          </a>
+        </Card.Footer>
+      </Card>
+    </Col>
   );
 }
+
