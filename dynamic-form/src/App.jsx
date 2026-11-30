@@ -4,6 +4,8 @@ import { useState } from 'react'
 // import viteLogo from './assets/vite.svg'
 import { Button, Col } from 'react-bootstrap'
 import NavbarMenu from '../components/NavbarMenu.jsx'
+import Introduction from '../components/introduction/introduction.jsx'
+import Services from '../components/Services/Services.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -11,6 +13,8 @@ function App() {
   return (
     <>
 <NavbarMenu/>
+<Introduction/>
+<Services/>
     </>
   )
 }
