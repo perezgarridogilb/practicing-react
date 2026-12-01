@@ -1,1 +1,1 @@
-export * from './CardService';
+export { default as CardService } from './CardService';

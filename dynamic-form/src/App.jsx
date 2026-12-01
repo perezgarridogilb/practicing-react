@@ -6,6 +6,7 @@ import { Button, Col } from 'react-bootstrap'
 import NavbarMenu from '../components/NavbarMenu.jsx'
 import Introduction from '../components/introduction/introduction.jsx'
 import Services from '../components/Services/Services.jsx'
+import { DynamicForm } from '../components/index.js'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,6 +16,7 @@ function App() {
 <NavbarMenu/>
 <Introduction/>
 <Services/>
+<DynamicForm/>
     </>
   )
 }
