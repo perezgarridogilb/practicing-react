@@ -33,7 +33,7 @@ return (
               </p>
             )}
           </div>
-<div className="container-text">
+<div className="container-text mb-3">
   {step > 0 && step < 3 && (
     <p className="next" onClick={showNextStep}>
       Next Step
