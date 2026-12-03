@@ -1,1 +1,1 @@
-export * from './ThirdStep';
+export { default as ThirdStep } from './ThirdStep';

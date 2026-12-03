@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-03T18:08:22.927Z","level":"info","message":"Tool invocation started","correlationId":"7193363c-a0d6-4402-8f30-83c65c89a0fd","tool":"testsprite_check_account_info"}
+{"timestamp":"2026-12-03T18:08:23.520Z","level":"info","message":"Tool invocation completed","correlationId":"7193363c-a0d6-4402-8f30-83c65c89a0fd","tool":"testsprite_check_account_info"}
