@@ -1,5 +1,5 @@
 import React from 'react';
 
-import {ThirdStep} from '../ThirdStep';
+import ThirdStep from '../ThirdStep';
 
 describe('<ThirdStep />', () => {});

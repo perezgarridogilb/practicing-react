@@ -1,5 +1,5 @@
 import React from 'react';
 
-import {CardService} from '../CardService';
+import CardService from '../CardService';
 
 describe('<CardService />', () => {});
